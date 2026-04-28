@@ -1,0 +1,42 @@
+.about-page {
+  padding: 40px 24px 56px;
+  max-width: 38rem;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.about-page h1 {
+  margin: 0 0 16px;
+  font-size: clamp(1.75rem, 3vw, 2.1rem);
+  letter-spacing: -0.03em;
+  background: var(--hero-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-page p {
+  line-height: 1.65;
+  color: var(--text);
+  font-size: 1.02rem;
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+}
+
+.about-page a {
+  color: var(--secondary-hover);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--secondary-soft);
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.about-page a:hover {
+  color: var(--primary);
+  border-color: var(--primary-soft);
+}
